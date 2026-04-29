@@ -1,5 +1,8 @@
-# Iot Devices Network Anomany Detection using Machine Learning
-<p align=center><img width="650" height="200" alt="image" src="https://github.com/user-attachments/assets/8269c152-175b-4404-8dc1-33fa57f6d708" /></p>
+
+# IoT Devices Network Anomaly Detection
+
+> **Collaborative project** with [@eshita-ds](https://github.com/eshita-ds)  
+> **My contributions:** Exploratory data analysis (EDA), feature engineering, and model preparation — including correlation matrix analysis, Shapiro-Wilk normality testing, outlier analysis, and feature selection from 82+ raw PCAP-derived attributes.
 
 ## Introduction
 
@@ -86,25 +89,4 @@ The experiment compares various algorithms using precision-recall curves, ROC cu
 - **Advanced Hyperparameter Tuning:** Employing more sophisticated hyperparameter tuning techniques, such as Bayesian optimization, could further enhance the perfor- mance of the models.
 - **Real-time Implementation:** Developing real-time anomaly detection systems based on the findings could provide practical insights into the deployment and effectiveness of these models in live IoT environments.
 
-## License
-MIT License
 
-Copyright (c) 2024 Eshita Gupta
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
